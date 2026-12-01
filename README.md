@@ -5,6 +5,8 @@
 Outpost Agent is an AI-powered collaborative workspace that brings together intelligent AI agents, interactive canvases, and structured documentation in one place. It helps users organize ideas, visualize complex systems, and work with AI to turn concepts into structured, actionable workflows.
 
 Instead of switching between multiple tools, Outpost provides a unified environment where users can interact with AI, design diagrams, document ideas, and collaborate on projects.
+<img width="960" height="840" alt="Analysis output 1" src="https://github.com/user-attachments/assets/ecf7078e-8a67-469c-b372-f54c749c914a" />
+
 
 ##  Features
 
